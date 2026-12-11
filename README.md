@@ -1,3 +1,1 @@
-## Screenshot
-
-![Project Screenshot](./img.png)
+![Project Screenshot](./public/img.jpg.png)
